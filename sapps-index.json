@@ -1,0 +1,157 @@
+{
+  "format": "spring-sapps-index",
+  "version": 1,
+  "generatedAt": "2026-12-27T16:49:47.091507+00:00",
+  "packages": [
+    {
+      "id": "me.elguille.bounce",
+      "name": "Bounce",
+      "version": "1.3",
+      "build": 8,
+      "genre": "Games",
+      "description": "",
+      "file": "Bounce.sapp",
+      "size": 2047995
+    },
+    {
+      "id": "com.sonic89.cydia",
+      "name": "Cydia",
+      "version": "1.0",
+      "build": 9,
+      "genre": "Utilities",
+      "description": "A Cydia-style package browser for Spring apps. Browse sources, search packages, queue .sapp downloads, and hand them to Spring's installer.",
+      "file": "Cydia.sapp",
+      "size": 21333
+    },
+    {
+      "id": "com.sonic89.devicedashboard",
+      "name": "Device Dashboard",
+      "version": "1.0",
+      "build": 1,
+      "genre": "Utilities",
+      "description": "A Spring device dashboard for model, operating system, battery state and launcher runtime information.",
+      "file": "DeviceDashboard.sapp",
+      "size": 6810
+    },
+    {
+      "id": "com.sonic89.files",
+      "name": "File Manager",
+      "version": "1.0",
+      "build": 1,
+      "genre": "Utilities",
+      "description": "A File Manager for Spring.",
+      "file": "FileManager.sapp",
+      "size": 13145
+    },
+    {
+      "id": "me.elguille.weather",
+      "name": "Forecast",
+      "version": "1.1",
+      "build": 2,
+      "genre": "Weather",
+      "description": "",
+      "file": "Forecast.sapp",
+      "size": 1837294
+    },
+    {
+      "id": "me.elguille.highrise",
+      "name": "Highrise",
+      "version": "1.2.0",
+      "build": 11,
+      "genre": "Games",
+      "description": "",
+      "file": "Highrise.sapp",
+      "size": 4662997
+    },
+    {
+      "id": "com.sonic89.media",
+      "name": "Media Player",
+      "version": "1.0",
+      "build": 1,
+      "genre": "Utilities",
+      "description": "A new advanced Media player with a Visualizer.",
+      "file": "MediaPlayer.sapp",
+      "size": 15687
+    },
+    {
+      "id": "com.yingyang.app",
+      "name": "My YingYang",
+      "version": "1.0",
+      "build": 1,
+      "genre": "Utilities",
+      "description": "Manage you YingYang account notes, local profiles, devices and service preferences, generate numbered devices, and get offline support help with everything YingYang.",
+      "file": "YingYang.sapp",
+      "size": 25832
+    },
+    {
+      "id": "com.apple.nikeipod",
+      "name": "Nike + iPod",
+      "version": "1.0",
+      "build": 3,
+      "genre": "Utilities",
+      "description": "A Nike + iPod inspired workout companion with motion based step counts, pace and distance estimates, music library playback, run goals and workout history.",
+      "file": "Nike+iPod.sapp",
+      "size": 10898
+    },
+    {
+      "id": "me.elguille.passes",
+      "name": "Passes",
+      "version": "1.0",
+      "build": 1,
+      "genre": "Lifestyle",
+      "description": "",
+      "file": "Passes.sapp",
+      "size": 644759
+    },
+    {
+      "id": "me.elguille.recipes",
+      "name": "Recipes",
+      "version": "1.2",
+      "build": 3,
+      "genre": "Lifestyle",
+      "description": "",
+      "file": "Recipes.sapp",
+      "size": 24804
+    },
+    {
+      "id": "com.sonic89.connect",
+      "name": "Spring Connect",
+      "version": "1.0",
+      "build": 4,
+      "genre": "Productivity",
+      "description": "Pair Spring launchers through an HTTPS relay, publish and import pairing files, and share custom pairing metadata.",
+      "file": "Connect.sapp",
+      "size": 15263
+    },
+    {
+      "id": "com.sonic89.springnotes",
+      "name": "Spring Notes",
+      "version": "1.0",
+      "build": 1,
+      "genre": "Productivity",
+      "description": "A lightweight Spring notes app with pinned notes, search, long-form text editing and local storage.",
+      "file": "SpringNotes.sapp",
+      "size": 7014
+    },
+    {
+      "id": "me.elguille.springsdk",
+      "name": "Spring SDK",
+      "version": "1.2",
+      "build": 6,
+      "genre": "Education",
+      "description": "",
+      "file": "Spring SDK.sapp",
+      "size": 260586
+    },
+    {
+      "id": "com.sonic89.themelab",
+      "name": "Theme Lab",
+      "version": "1.0",
+      "build": 1,
+      "genre": "Utilities",
+      "description": "Create, preview, save and export color palettes for Spring app developers.",
+      "file": "ThemeLab.sapp",
+      "size": 8729
+    }
+  ]
+}
